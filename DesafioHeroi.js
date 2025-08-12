@@ -1,5 +1,5 @@
-let nome = "Thiago";
-let xp = 100001;
+let nome = "";
+let xp = ;
 let categoria;
 
 if (xp <= 1000) {categoria = "Ferro"}
